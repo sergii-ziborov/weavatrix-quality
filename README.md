@@ -1,5 +1,7 @@
 # Weavatrix Quality (`wvq`)
 
+<img src="https://weavatrix.com/assets/weavatrix-mark.png" alt="Weavatrix" width="64" height="64">
+
 [![CI](https://github.com/Weavatrix/weavatrix-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/Weavatrix/weavatrix-quality/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@weavatrix/wvq/alpha.svg)](https://www.npmjs.com/package/@weavatrix/wvq)
 [![MCP](https://img.shields.io/badge/MCP-io.github.Weavatrix%2Fweavatrix--quality-blue)](https://registry.modelcontextprotocol.io/)
@@ -372,7 +374,7 @@ npx playwright install chromium
 | Weavatrix-backed impact + selection | A browser engine (Playwright stays) |
 | CLI + MCP + typed JS boundary | An OpenSpec fork |
 | 0 LLM tokens on the green path | Automatic silent oracle healing |
-| Fail-closed on unknown schemas | A single global â€œquality %â€ |
+| Fail-closed on unknown schemas | A single global â€œquality %â€^] |
 
 Place in the ecosystem:
 

@@ -4,7 +4,7 @@
   "title": "Weavatrix Quality",
   "description": "Revision-bound quality planning, execution, evidence, proof, and Playwright authoring.",
   "repository": {
-    "url": "https://github.com/Weavatrix/weavatrix-quality",
+    "url": "https://github.com/sergii-ziborov/weavatrix-quality",
     "source": "github"
   },
   "version": "0.1.0-alpha.5",
@@ -33,6 +33,15 @@
           "default": ".",
           "isRequired": false
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://weavatrix.com/assets/weavatrix-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
       ]
     }
   ]
